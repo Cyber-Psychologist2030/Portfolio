@@ -1,0 +1,137 @@
+/* ---------- Box model reset ---------- */
+* {
+  box-sizing: border-box;
+}
+
+/* ---------- Element selectors ---------- */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f2f5fa;          /* HEX */
+  color: #222222;                     /* HEX */
+  line-height: 1.6;
+}
+
+p {
+  margin: 0 0 12px 0;
+}
+
+h2 {
+  color: #14294B;
+  margin-top: 0;
+}
+
+h3 {
+  color: #14294B;
+  margin-bottom: 8px;
+}
+
+/* ---------- ID selector ---------- */
+#main-title {
+  margin: 0 0 16px 0;
+  font-size: 2rem;
+  color: white;                       /* named color */
+}
+
+/* ---------- Header & navigation ---------- */
+.site-header {
+  background-color: #14294B;
+  padding: 24px 20px;
+  text-align: center;
+}
+
+.nav-link {
+  display: inline-block;
+  color: rgb(255, 255, 255);          /* rgb() */
+  text-decoration: none;
+  padding: 8px 18px;
+  margin: 0 4px;
+  border-radius: 6px;
+}
+
+/* ---------- Interactive pseudo-class ---------- */
+.nav-link:hover {
+  background-color: gold;
+  color: #14294B;
+}
+
+/* ---------- Layout ---------- */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* ---------- Reusable card class (margin, padding, border, border-radius) ---------- */
+.card {
+  background-color: white;
+  margin: 24px 0;
+  padding: 24px;
+  border: 2px solid #14294B;
+  border-radius: 12px;
+}
+
+/* ---------- About section ---------- */
+.about-content {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.about-content img {
+  border-radius: 50%;
+  border: 3px solid #14294B;
+  object-fit: cover;
+}
+
+/* ---------- Table styling ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid #999999;
+  text-align: left;
+}
+
+th {
+  background-color: #14294B;
+  color: white;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #eef2f8;
+}
+
+/* ---------- List styling ---------- */
+.skills-list {
+  list-style-type: square;
+  padding-left: 28px;
+}
+
+/* ---------- Links ---------- */
+.text-link {
+  color: #1a5fb4;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background-color: #14294B;
+  color: white;
+  text-align: center;
+  padding: 14px;
+  margin-top: 30px;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 600px) {
+  .about-content {
+    flex-direction: column;
+  }
+}
